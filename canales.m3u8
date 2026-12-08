@@ -2,7 +2,7 @@
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Cesardager/TV/refs/heads/main/logos/dsports.jpg",DSports
 #EXTGRP:Deportes
-http://181.78.82.130:8000/play/a0r5/index.m3u8
+http://186.33.57.100:8000/play/a2o3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Cesardager/TV/refs/heads/main/logos/dsports.jpg",DSports[alt]
 #EXTGRP:Deportes
